@@ -1,3 +1,5 @@
+// 등급표
+
 import { toggleThemeAtom } from "atoms";
 import { useEffect, useState } from "react";
 import ReactModal from "react-modal";
